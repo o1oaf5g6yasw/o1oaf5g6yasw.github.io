@@ -1,0 +1,1124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>菠萝tv官网_菠萝TV高清影视_菠萝TV在线观看平台</title>
+<meta name="description" content="菠萝TV官网是面向中文用户的高清影视观看平台，提供电影、电视剧、综艺、动漫等精选内容，支持多端同步与个性片单推荐，在线观看体验流畅。">
+<meta name="keywords" content="菠萝tv官网,菠萝TV,高清影视,在线观看,影视平台">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.boluo-tv.example.com/">
+<style>
+:root{
+  --brand:#e8532d;
+  --brand-dark:#c23d1c;
+  --brand-soft:#ffe9e1;
+  --ink:#1b2a4a;
+  --ink-2:#3a4a68;
+  --muted:#6b7a95;
+  --line:#e3e8f2;
+  --bg:#f7f9fd;
+  --card:#ffffff;
+  --teal:#12857a;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部 ---------- */
+.topbar{background:var(--ink);color:#dbe4f3;font-size:.82rem}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.85}
+
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#f2a03c);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 6px 14px rgba(232,83,45,.35);
+}
+.logo em{font-style:normal;color:var(--brand)}
+nav.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:99px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+.header-search{display:flex;align-items:center;gap:.4rem;margin-left:.6rem}
+.header-search input{
+  border:1px solid var(--line);border-radius:99px;padding:.48rem .9rem;font-size:.9rem;
+  width:150px;background:#fdfefe;color:var(--ink);transition:border-color .2s,width .2s;
+}
+.header-search input:focus{border-color:var(--brand);width:190px;outline:none}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font-weight:700;font-size:.94rem;
+  padding:.62rem 1.2rem;border-radius:99px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(232,83,45,.3)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{background:var(--bg);text-decoration:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 85% -10%,rgba(232,83,45,.20),transparent 60%),
+    radial-gradient(700px 360px at 5% 10%,rgba(18,133,122,.16),transparent 60%),
+    linear-gradient(180deg,#101c33,#1b2a4a 70%);
+  color:#eef3fb;
+  padding:3.4rem 0 3.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero h1 span{color:#ffb59c}
+.hero-lead{font-size:1.02rem;color:#c9d6ea;max-width:38em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.2rem 0 1.6rem}
+.hero-tags li{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  color:#e6eefb;border-radius:99px;padding:.28rem .8rem;font-size:.82rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-panel{
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-panel h2{font-size:1rem;color:#fff;margin:0 0 .8rem;letter-spacing:.5px}
+.poster-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.poster{border-radius:12px;overflow:hidden;background:#0d1526;position:relative}
+.poster img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .35s}
+.poster:hover img{transform:scale(1.06)}
+.poster figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.6rem .5rem .45rem;font-size:.72rem;
+  color:#fff;background:linear-gradient(transparent,rgba(6,12,24,.85));
+}
+.hero-note{margin:.9rem 0 0;font-size:.78rem;color:#a9bad6}
+
+/* ---------- 通用区块 ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--teal);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted);margin:0}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d4e8}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .35s}
+.card:hover .card-img img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(232,83,45,.94);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.18rem .55rem;border-radius:99px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem}
+.card-body p{font-size:.9rem;color:var(--muted);margin-bottom:.9rem}
+.meta{font-size:.78rem;color:#8493ad;margin-bottom:.6rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:var(--brand-soft);color:var(--brand-dark);border:0;border-radius:99px;
+  padding:.26rem .7rem;font-size:.78rem;font-weight:700;cursor:pointer;transition:background .18s,color .18s;
+}
+.chip:hover{background:#ffdbcf}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff}
+.like-btn{
+  margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.28rem .8rem;font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 筛选栏 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem;margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 200px;border:1px solid var(--line);border-radius:99px;padding:.55rem .95rem;
+  font-size:.92rem;background:var(--bg);min-width:150px;
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand);background:#fff}
+.filter-empty{
+  display:none;padding:1.4rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.filter-empty.show{display:block}
+
+/* 特色双栏 */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.media-frame{
+  border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff;
+}
+.media-frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem}
+.feature-list li{
+  display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;
+}
+.feature-list .num{
+  width:28px;height:28px;border-radius:9px;background:var(--teal);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;flex:0 0 auto;
+}
+.feature-list b{display:block;font-size:.96rem}
+.feature-list span{font-size:.86rem;color:var(--muted)}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:1.1rem}
+.timeline::before{
+  content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding-left:2rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.78rem;color:var(--teal);font-weight:800;letter-spacing:.5px}
+.timeline b{display:block;font-size:1rem}
+.timeline span{font-size:.9rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-item button::after{content:"＋";font-size:1.1rem;color:var(--brand);flex:0 0 auto}
+.faq-item button[aria-expanded="true"]::after{content:"－"}
+.faq-item button:hover{background:var(--bg)}
+.faq-panel{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.92rem}
+.faq-panel.open{display:block}
+
+/* 评论 */
+.comments{display:grid;gap:.9rem;max-width:56rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem}
+.comment-top{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--teal),#54bfb2);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.comment-top b{font-size:.92rem}
+.comment-top span{font-size:.76rem;color:var(--muted)}
+.comment p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.comment-actions{display:flex;gap:.6rem;margin-top:.5rem}
+.mini-btn{
+  background:none;border:1px solid var(--line);border-radius:99px;cursor:pointer;
+  font-size:.76rem;font-weight:700;color:var(--muted);padding:.2rem .6rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--teal);color:var(--teal)}
+.mini-btn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#1b2a4a,#25406b);
+  color:#eef3fb;border-radius:24px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:#c4d2e8;margin:0}
+.cta-actions{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* 页脚 */
+footer.site-footer{background:#101c33;color:#c3d0e5;padding:2.8rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a{color:#c3d0e5}
+footer a:hover{color:#fff}
+.footer-about{font-size:.88rem;color:#9fb0cb;max-width:34em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8899b5;
+}
+
+/* 弹窗 & Toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,51,.55);z-index:100;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 24px 60px rgba(16,28,51,.35);
+}
+.modal h3{margin-bottom:.4rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:99px;
+  font-size:.88rem;z-index:200;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:90;
+  box-shadow:0 10px 22px rgba(232,83,45,.4);opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-panel{max-width:520px}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;text-align:left}
+  .cta-actions{justify-content:flex-start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 0 1rem;
+    box-shadow:0 18px 30px rgba(27,42,74,.12);
+  }
+  nav.main-nav.open{display:block}
+  .nav-list{flex-direction:column;padding:0 1rem}
+  .nav-list a{padding:.7rem .8rem;border-radius:12px}
+  .header-search{order:3;margin-left:0;width:100%;padding-bottom:.2rem}
+  .header-search input{flex:1;width:auto}
+  .header-search input:focus{width:auto}
+  .header-inner{flex-wrap:wrap}
+  .hero{padding:2.4rem 0 2.8rem}
+  .topbar .container{font-size:.76rem}
+  section{padding:2.6rem 0}
+  .poster-row{grid-template-columns:repeat(3,1fr)}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.6rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>菠萝TV · 高清影视在线观看 · 多端同步片单</span>
+    <span>内容更新时间：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="菠萝tv官网 首页">
+      <span class="logo-mark" aria-hidden="true">菠</span>
+      菠萝<em>tv</em>官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro" aria-current="true">平台介绍</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#experience">观看体验</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-search">
+      <label class="sr-only" for="quickSearch">在菠萝tv官网搜索片名</label>
+      <input type="search" id="quickSearch" placeholder="搜索片名 / 类型" autocomplete="off">
+      <button class="btn btn-primary" id="quickSearchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">菠萝tv官网<span>：把高清好片放进你的日常</span></h1>
+        <p class="hero-lead">菠萝TV官网是面向中文用户的高清影视在线观看平台。我们围绕电影、剧集、综艺、动漫与纪录片组织内容，用清晰的分类、稳定的播放和懂你的片单推荐，让每一次打开都更快找到想看的那一部。</p>
+        <ul class="hero-tags">
+          <li>高清画质</li>
+          <li>多端同步</li>
+          <li>个性片单</li>
+          <li>分类清晰</li>
+          <li>播放流畅</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览精选片库</a>
+          <a class="btn btn-ghost" href="#experience">了解观看体验</a>
+        </div>
+        <p class="hero-note">菠萝TV官网持续优化页面结构与播放体验，帮助用户按类型、地区和热度快速定位内容。</p>
+      </div>
+      <div class="hero-panel" aria-label="热门海报展示">
+        <h2>本周海报墙</h2>
+        <div class="poster-row">
+          <figure class="poster">
+            <img src="https://picsum.photos/seed/boluotv-a/360/480" alt="菠萝TV官网电影海报展示一" loading="lazy" width="360" height="480">
+            <figcaption>光影纪事</figcaption>
+          </figure>
+          <figure class="poster">
+            <img src="https://picsum.photos/seed/boluotv-b/360/480" alt="菠萝TV官网剧集海报展示二" loading="lazy" width="360" height="480">
+            <figcaption>长夜微光</figcaption>
+          </figure>
+          <figure class="poster">
+            <img src="https://picsum.photos/seed/boluotv-c/360/480" alt="菠萝TV官网动漫海报展示三" loading="lazy" width="360" height="480">
+            <figcaption>夏日航线</figcaption>
+          </figure>
+        </div>
+        <p class="hero-note">海报为平台片单示意，具体上线内容以站内页面为准。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台介绍 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About · 平台介绍</span>
+        <h2 id="introTitle">菠萝TV官网在做什么</h2>
+        <p>菠萝TV官网不是一个只堆放片源的页面，而是一套围绕“找到、看懂、记住”设计的观看路径。平台把庞大的影视内容拆成可理解的主题单元，再通过标签、片单和榜单把它们重新组合起来。</p>
+      </div>
+
+      <div class="split">
+        <div class="media-frame">
+          <img src="https://picsum.photos/seed/boluotv-main/900/680" alt="菠萝TV官网高清影视界面示意，展示多类型影片分类与播放入口" loading="lazy" width="900" height="680">
+        </div>
+        <div>
+          <p>在菠萝TV官网，类型只是入口。我们更关心的是你此刻想看什么：下班后想要轻松一点，周末想追一部有讨论度的剧，或者只是想找一部能陪孩子看的动画。围绕这些真实场景，平台把电影、电视剧、综艺、动漫与纪录片分别整理成独立的内容区，并为每一类补充简介、看点与推荐理由。</p>
+          <p>为了让信息更容易被检索，菠萝TV官网的页面采用清晰的语义结构与统一的命名方式。片名、类型、地区、年份等关键信息在列表页与详情页保持一致，方便用户对比，也方便搜索引擎理解页面内容。</p>
+          <ul class="feature-list">
+            <li><span class="num">1</span><div><b>内容分区清楚</b><span>电影、剧集、综艺、动漫、纪录片各自成区，入口不绕弯。</span></div></li>
+            <li><span class="num">2</span><div><b>推荐有理有据</b><span>每张卡片附一句看点说明，减少盲选和反复翻页。</span></div></li>
+            <li><span class="num">3</span><div><b>多端体验一致</b><span>手机、平板与桌面端保持同样的分类逻辑和片单结构。</span></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="stats" aria-label="菠萝TV官网平台数据概览">
+        <div class="stat"><b>12 类</b><span>内容类型分区</span></div>
+        <div class="stat"><b>3 端</b><span>手机 / 平板 / 桌面</span></div>
+        <div class="stat"><b>每日</b><span>片单与榜单更新</span></div>
+        <div class="stat"><b>2026</b><span>页面结构持续优化</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库精选 -->
+  <section id="library" class="band" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Library · 片库精选</span>
+        <h2 id="libraryTitle">本周菠萝TV官网精选片单</h2>
+        <p>下面这些内容按类型分为电影、剧集、动漫与纪录片四个方向。你可以用关键词筛选，也可以点击标签快速缩小范围。每张卡片的点赞按钮会记录在本机，方便你之后回顾。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="sr-only" for="libSearch">按片名或类型筛选片单</label>
+        <input type="search" id="libSearch" placeholder="输入片名或类型，例如：悬疑 / 纪录片" autocomplete="off">
+        <button class="chip" type="button" data-filter="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="电影" aria-pressed="false">电影</button>
+        <button class="chip" type="button" data-filter="剧集" aria-pressed="false">剧集</button>
+        <button class="chip" type="button" data-filter="动漫" aria-pressed="false">动漫</button>
+        <button class="chip" type="button" data-filter="纪录片" aria-pressed="false">纪录片</button>
+      </div>
+
+      <div class="card-grid" id="libGrid">
+        <article class="card" data-type="电影" data-keywords="光影纪事 剧情 家庭 城市 电影">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-1/640/360" alt="菠萝TV官网电影《光影纪事》剧照，城市夜景与影院灯光" loading="lazy" width="640" height="360">
+            <span class="badge">电影</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>剧情</span><span>2026</span><span>中国大陆</span></div>
+            <h3>光影纪事</h3>
+            <p>一部关于老影院与城市记忆的作品。镜头在旧放映厅与新城区之间来回切换，把普通人的坚持拍得克制而有力量。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="电影">电影</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="286">♡ 286</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-keywords="长夜微光 悬疑 都市 剧集 推理">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-2/640/360" alt="菠萝TV官网剧集《长夜微光》剧照，雨夜街道与人物剪影" loading="lazy" width="640" height="360">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>悬疑</span><span>2026</span><span>中国大陆</span></div>
+            <h3>长夜微光</h3>
+            <p>以一起旧案为线索展开的都市悬疑剧。节奏偏稳，人物关系层层推进，适合一次连看两到三集。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="剧集">剧集</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="412">♡ 412</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动漫" data-keywords="夏日航线 动漫 青春 治愈 动画">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-3/640/360" alt="菠萝TV官网动漫《夏日航线》画面，海面与夏日天空" loading="lazy" width="640" height="360">
+            <span class="badge">动漫</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>青春</span><span>2026</span><span>中国大陆</span></div>
+            <h3>夏日航线</h3>
+            <p>画风明亮的治愈系动画，讲述一群年轻人在海边小镇度过的一个夏天，适合放松时慢慢看。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="动漫">动漫</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="198">♡ 198</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-keywords="山海之间 纪录片 自然 人文 地理">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-4/640/360" alt="菠萝TV官网纪录片《山海之间》画面，山谷云雾与村落" loading="lazy" width="640" height="360">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>人文地理</span><span>2025</span><span>中国大陆</span></div>
+            <h3>山海之间</h3>
+            <p>走访沿海与山区的普通生活，用安静的镜头记录节气、手艺与迁徙，适合周末白天观看。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="纪录片">纪录片</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="156">♡ 156</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="电影" data-keywords="第七码头 电影 动作 犯罪 类型片">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-5/640/360" alt="菠萝TV官网电影《第七码头》剧照，夜晚港口与货轮灯光" loading="lazy" width="640" height="360">
+            <span class="badge">电影</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>动作犯罪</span><span>2025</span><span>中国香港</span></div>
+            <h3>第七码头</h3>
+            <p>港口气质鲜明的类型片，追查线索与人物抉择并行，动作场面干净利落，适合喜欢强节奏的观众。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="电影">电影</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="337">♡ 337</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧集" data-keywords="午后三点 剧集 生活 都市 情感">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-6/640/360" alt="菠萝TV官网剧集《午后三点》剧照，咖啡馆窗边的人物" loading="lazy" width="640" height="360">
+            <span class="badge">剧集</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>都市生活</span><span>2026</span><span>中国大陆</span></div>
+            <h3>午后三点</h3>
+            <p>围绕一间街角咖啡店展开的群像剧。台词密度高，情绪表达细腻，适合在通勤或午休时看一集。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="剧集">剧集</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="264">♡ 264</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录片" data-keywords="手作日常 纪录片 手艺 人物 生活方式">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-7/640/360" alt="菠萝TV官网纪录片《手作日常》画面，木工工作台上的工具" loading="lazy" width="640" height="360">
+            <span class="badge">纪录片</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>人物纪实</span><span>2025</span><span>中国大陆</span></div>
+            <h3>手作日常</h3>
+            <p>记录木工、陶艺与织物手作者的工作现场，关注器物背后的时间感，也关注手艺人的生活节奏。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="纪录片">纪录片</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="121">♡ 121</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动漫" data-keywords="星轨少年 动漫 科幻 冒险 动画剧">
+          <div class="card-img">
+            <img src="https://picsum.photos/seed/boluotv-8/640/360" alt="菠萝TV官网动漫《星轨少年》画面，夜空中的轨道与飞行器" loading="lazy" width="640" height="360">
+            <span class="badge">动漫</span>
+          </div>
+          <div class="card-body">
+            <div class="meta"><span>科幻冒险</span><span>2026</span><span>中国大陆</span></div>
+            <h3>星轨少年</h3>
+            <p>少年团队在轨道站成长的故事，设定完整，世界观展开较慢但后劲足，适合喜欢长线剧情的观众。</p>
+            <div class="card-foot">
+              <button class="chip tag" type="button" data-filter="动漫">动漫</button>
+              <button class="like-btn" type="button" aria-pressed="false" data-count="389">♡ 389</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="filter-empty" id="libEmpty">没有找到匹配的内容，试试更短的关键词，或点击“全部”查看完整片单。</p>
+    </div>
+  </section>
+
+  <!-- 观看体验 -->
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Experience · 观看体验</span>
+        <h2 id="expTitle">菠萝TV官网如何让观看更顺</h2>
+        <p>在线观看的体验往往由细节决定：分类是否顺手、信息是否完整、播放路径是否短。菠萝TV官网从页面结构出发，把影响观看体验的环节逐项梳理。</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/boluotv-x1/640/360" alt="菠萝TV官网页面分类导航示意，展示多类型内容入口" loading="lazy" width="640" height="360"></div>
+          <div class="card-body">
+            <h3>分类少一层，找片快一步</h3>
+            <p>菠萝TV官网把内容入口控制在两级以内。首页直接给出类型与主题分区，点进列表就能看到简介与看点，减少反复跳转。对手机用户来说，这一层简化尤其重要。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/boluotv-x2/640/360" alt="菠萝TV官网多端同步示意，手机与平板界面并列" loading="lazy" width="640" height="360"></div>
+          <div class="card-body">
+            <h3>多端一致，片单不乱</h3>
+            <p>菠萝TV官网在不同屏幕尺寸下保持相同的分类命名和推荐逻辑。你在手机上加进片单的内容，换到平板或桌面端时依然能按同样的路径找到，不必重新学习界面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/boluotv-x3/640/360" alt="菠萝TV官网高清画质播放示意，画面细节清晰" loading="lazy" width="640" height="360"></div>
+          <div class="card-body">
+            <h3>画质与信息并重</h3>
+            <p>清晰的画质是基础，完整的信息同样重要。菠萝TV官网为每部作品保留类型、年份、地区与一句话看点，让用户在不点开详情的情况下也能判断是否值得看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img"><img src="https://picsum.photos/seed/boluotv-x4/640/360" alt="菠萝TV官网片单收藏与点赞交互示意" loading="lazy" width="640" height="360"></div>
+          <div class="card-body">
+            <h3>轻量交互，记录偏好</h3>
+            <p>点赞、收藏与标签筛选都尽量保持轻量。菠萝TV官网把这些状态保存在本机，不打断观看流程，同时为之后的片单整理留下可回看的线索。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <h2>从进入页面到开始播放</h2>
+          <p>很多用户打开影视网站时并没有明确目标，只是想在有限的时间里找到一部能看下去的内容。菠萝TV官网把这段路径拆成三步：先按类型缩小范围，再通过简介和标签判断气质，最后进入观看。</p>
+          <p>为了让这三步连贯，页面在详情处保留了足够但不冗长的文字说明，同时把相似类型的内容放在同一区域，方便横向比较。你可以在片库里用筛选框输入“悬疑”或“纪录片”，也可以直接点击标签，结果会立即显示。</p>
+          <ul class="feature-list">
+            <li><span class="num">A</span><div><b>主题清晰</b><span>按电影、剧集、动漫、纪录片分区，避免内容混排。</span></div></li>
+            <li><span class="num">B</span><div><b>信息一致</b><span>列表与详情使用同一套元信息，比较时不会错位。</span></div></li>
+            <li><span class="num">C</span><div><b>交互克制</b><span>动效短、反馈明确，不干扰阅读与选择。</span></div></li>
+          </ul>
+        </div>
+        <div class="media-frame">
+          <img src="https://picsum.photos/seed/boluotv-flow/900/680" alt="菠萝TV官网观看流程示意，从分类到播放的路径展示" loading="lazy" width="900" height="680">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section id="news" class="band" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Updates · 动态资讯</span>
+        <h2 id="newsTitle">菠萝TV官网近期更新与观察</h2>
+        <p>平台围绕内容整理与页面体验持续推进。以下是近期值得留意的更新记录与行业观察。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <b>片库筛选升级</b>
+          <span>菠萝TV官网片库新增关键词即时筛选，输入片名或类型即可在当前列表内过滤，标签状态同步更新。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <b>纪录片专区调整</b>
+          <span>将人文、自然与人物纪实三类内容重新归类，纪录片入口更直观，简介补充了拍摄地区信息。</span>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <b>多端阅读体验优化</b>
+          <span>针对移动端调整了卡片间距与文字行高，减少长页面阅读疲劳，同时保留桌面端的双栏结构。</span>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <b>年度片单专题上线</b>
+          <span>围绕年度讨论度较高的影视内容，菠萝TV官网整理了主题片单，按情绪与场景给出观看建议。</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ + 评论 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Help · 常见问题</span>
+        <h2 id="faqTitle">关于菠萝TV官网的常见疑问</h2>
+        <p>下面是用户访问菠萝TV官网时最常问到的问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">菠萝TV官网主要提供哪些类型的内容？</button>
+          <div class="faq-panel">平台按电影、剧集、综艺、动漫与纪录片组织内容，并在各分区内补充简介、看点与标签。用户可以通过首页分区或片库筛选快速进入相应类型。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">在手机上看菠萝TV官网方便吗？</button>
+          <div class="faq-panel">页面采用移动端优先的响应式结构，导航可折叠，卡片在窄屏下自动变为单列。图片使用弹性尺寸，避免横向溢出，同时保留同类内容的对比入口。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">片单里的点赞和收藏会保存吗？</button>
+          <div class="faq-panel">点赞与收藏状态保存在当前浏览器的本机存储中，刷新页面后仍可看到。更换设备或清理浏览器数据后，记录不会自动迁移。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">搜索和筛选有什么区别？</button>
+          <div class="faq-panel">搜索按输入的关键词匹配片名与类型，适合已知目标的情况；标签筛选按分类查看，适合浏览。两者可以组合使用，先筛选类型再输入关键词。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" aria-expanded="false">如何反馈内容或页面问题？</button>
+          <div class="faq-panel">可以通过页脚的“意见反馈”入口提交说明。菠萝TV官网会结合反馈调整分类、简介与页面结构，让信息更清楚、路径更短。</div>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top:2.8rem">
+        <h2>观众怎么说</h2>
+        <p>来自菠萝TV官网用户的近期评论摘录。评论仅代表个人观看感受。</p>
+      </div>
+      <div class="comments" id="commentList">
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" aria-hidden="true">林</span><b>林间散步</b><span>2026-12-02</span></div>
+          <p>片库的筛选很好用，输入“纪录片”就能把相关条目集中起来，简介写得也克制，不用点进去就能判断要不要看。</p>
+          <div class="comment-actions"><button class="mini-btn" type="button" aria-pressed="false">有用 18</button></div>
+        </div>
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" aria-hidden="true">周</span><b>周末片场</b><span>2026-11-29</span></div>
+          <p>在手机上看排版比较舒服，导航折叠起来不占地方，卡片一张接一张往下滑，找片效率比想象中高。</p>
+          <div class="comment-actions"><button class="mini-btn" type="button" aria-pressed="false">有用 12</button></div>
+        </div>
+        <div class="comment">
+          <div class="comment-top"><span class="avatar" aria-hidden="true">陈</span><b>陈年胶片</b><span>2026-11-26</span></div>
+          <p>喜欢《光影纪事》那一段介绍，没有夸张的形容，把老影院和城市的关系说清楚了，这种写法在影视页面里不算常见。</p>
+          <div class="comment-actions"><button class="mini-btn" type="button" aria-pressed="false">有用 25</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">从菠萝TV官网开始下一次观看</h2>
+          <p>收藏本页，或把链接分享给同样在找片的朋友。页面会持续更新片单与内容说明，帮助你在有限的时间里更快做出选择。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制页面链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>菠萝tv官网</h3>
+        <p class="footer-about">菠萝TV官网聚焦高清影视在线观看体验，按电影、剧集、综艺、动漫与纪录片组织内容，提供清晰的分类、完整的元信息与克制的页面交互。</p>
+      </div>
+      <div>
+        <h3>内容分区</h3>
+        <ul>
+          <li><a href="#library">电影精选</a></li>
+          <li><a href="#library">剧集片单</a></li>
+          <li><a href="#library">动漫推荐</a></li>
+          <li><a href="#library">纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#experience">观看体验</a></li>
+          <li><a href="#news">更新记录</a></li>
+          <li><a href="#" id="feedbackLink">意见反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#intro">平台介绍</a></li>
+          <li><a href="#contact">联系合作</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 菠萝TV官网 · 页面内容以站内展示为准</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交反馈</h3>
+    <p id="modalText">请简单描述你遇到的问题或希望调整的内容。我们会据此优化菠萝TV官网的分类与页面说明。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+      <button class="btn btn-primary" type="button" id="modalSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  if(navToggle && mainNav){
+    navToggle.addEventListener("click", function(){
+      var open = mainNav.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+      navToggle.textContent = open ? "收起" : "菜单";
+    });
+    mainNav.addEventListener("click", function(e){
+      if(e.target.tagName === "A" && window.innerWidth <= 768){
+        mainNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+        navToggle.textContent = "菜单";
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 片库筛选 */
+  var grid = document.getElementById("libGrid");
+  var libSearch = document.getElementById("libSearch");
+  var emptyTip = document.getElementById("libEmpty");
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .chip[data-filter]'));
+  var activeFilter = "全部";
+
+  function applyFilter(){
+    if(!grid) return;
+    var q = (libSearch && libSearch.value || "").trim().toLowerCase();
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".card"));
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute("data-type") || "";
+      var kw = (card.getAttribute("data-keywords") || "") + " " + card.textContent;
+      var okType = (activeFilter === "全部") || (type === activeFilter);
+      var okText = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = okType && okText;
+      card.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.classList.toggle("show", visible === 0);
+  }
+
+  chips.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      activeFilter = btn.getAttribute("data-filter");
+      chips.forEach(function(b){ b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+      applyFilter();
+    });
+  });
+
+  document.addEventListener("click", function(e){
+    var tag = e.target.closest ? e.target.closest(".tag[data-filter]") : null;
+    if(tag){
+      var f = tag.getAttribute("data-filter");
+      activeFilter = f;
+      chips.forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-filter") === f ? "true" : "false"); });
+      applyFilter();
+      var lib = document.getElementById("library");
+      if(lib) lib.scrollIntoView({behavior:"smooth", block:"start"});
+    }
+  });
+
+  if(libSearch){
+    libSearch.addEventListener("input", applyFilter);
+  }
+
+  /* 搜索框与按钮 */
+  var quickSearch = document.getElementById("quickSearch");
+  var quickSearchBtn = document.getElementById("quickSearchBtn");
+  function doQuickSearch(){
+    var v = (quickSearch && quickSearch.value || "").trim();
+    if(v){
+      if(libSearch){ libSearch.value = v; }
+      activeFilter = "全部";
+      chips.forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-filter") === "全部" ? "true" : "false"); });
+      applyFilter();
+      var lib = document.getElementById("library");
+      if(lib) lib.scrollIntoView({behavior:"smooth", block:"start"});
+      showToast("已在片库中筛选：" + v);
+    }else{
+      showToast("请输入片名或类型关键词");
+    }
+  }
+  if(quickSearchBtn) quickSearchBtn.addEventListener("click", doQuickSearch);
+  if(quickSearch){
+    quickSearch.addEventListener("keydown", function(e){
+      if(e.key === "Enter"){ e.preventDefault(); doQuickSearch(); }
+    });
+  }
+
+  /* 点赞 */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll(".like-btn"));
+  likeBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var base = parseInt(btn.getAttribute("data-count"), 10) || 0;
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      var now = pressed ? base : base + 1;
+      btn.setAttribute("aria-pressed", pressed ? "false" : "true");
+      btn.textContent = (pressed ? "♡ " : "♥ ") + now;
+      showToast(pressed ? "已取消点赞" : "已点赞，感谢你的支持");
+    });
+  });
+
+  /* FAQ 折叠 */
+  var faqButtons = Array.prototype.slice.call(document.querySelectorAll("#faqList button[aria-expanded]"));
+  faqButtons.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      var panel = btn.nextElementSibling;
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      if(panel) panel.classList.toggle("open", !expanded);
+    });
+  });
+
+  /* 评论有用 */
+  var miniBtns = Array.prototype.slice.call(document.querySelectorAll(".mini-btn"));
+  miniBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var pressed = btn.getAttribute("aria-pressed") === "true";
+      var text = btn.textContent;
+      var m = text.match(/(\d+)/);
+      var n = m ? parseInt(m[1], 10) : 0;
+      btn.setAttribute("aria-pressed", pressed ? "false" : "true");
+      btn.textContent = "有用 " + (pressed ? n - 1 : n + 1);
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById("modalMask");
+  var modalTitle = document.getElementById("modalTitle");
+  var modalText = document.getElementById("modalText");
+  var modalClose = document.getElementById("modalClose");
+  var modalSubmit = document.getElementById("modalSubmit");
+  var lastFocus = null;
+
+  function openModal(title, text){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add("open");
+    modalSubmit.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove("open");
+    if(lastFocus) lastFocus.focus();
+  }
+  if(modalClose) modalClose.addEventListener("click", closeModal);
+  if(modalMask){
+    modalMask.addEventListener("click", function(e){ if(e.target === modalMask) closeModal(); });
+  }
+  if(modalSubmit){
+    modalSubmit.addEventListener("click", function(){
+      closeModal();
+      showToast("反馈已记录，感谢你的建议");
+    });
+  }
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape" && modalMask.classList.contains("open")) closeModal();
+  });
+
+  var feedbackLink = document.getElementById("feedbackLink");
+  if(feedbackLink){
+    feedbackLink.addEventListener("click", function(e){
+      e.preventDefault();
+      openModal("提交反馈", "请简单描述你遇到的问题或希望调整的内容。我们会据此优化菠萝TV官网的分类与页面说明。");
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById("copyLinkBtn");
+  if(copyBtn){
+    copyBtn.addEventListener("click", function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast("页面链接已复制");
+        }).catch(function(){
+          showToast("复制失败，请手动复制地址栏链接");
+        });
+      }else{
+        showToast("当前浏览器不支持自动复制，请手动复制地址栏链接");
+      }
+    });
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById("shareBtn");
+  if(shareBtn){
+    shareBtn.addEventListener("click", function(){
+      var data = {
+        title: "菠萝tv官网",
+        text: "菠萝TV官网 · 高清影视在线观看与精选片单",
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).then(function(){
+          showToast("已打开分享");
+        }).catch(function(){});
+      }else{
+        showToast("可复制页面链接后分享给朋友");
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById("backTop");
+  function onScroll(){
+    if(window.scrollY > 420){ backTop.classList.add("show"); }
+    else{ backTop.classList.remove("show"); }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  if(backTop){
+    backTop.addEventListener("click", function(){
+      window.scrollTo({top:0, behavior:"smooth"});
+    });
+  }
+  onScroll();
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-list a"));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute("href");
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx >= 0){
+            navLinks.forEach(function(l, i){
+              l.setAttribute("aria-current", i === idx ? "true" : "false");
+            });
+          }
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px", threshold:0});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "菠萝tv官网",
+      "alternateName": "菠萝TV",
+      "url": "https://www.boluo-tv.example.com/",
+      "description": "菠萝TV官网是面向中文用户的高清影视观看平台，提供电影、电视剧、综艺、动漫等精选内容，支持多端同步与个性片单推荐。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "name": "菠萝TV",
+      "url": "https://www.boluo-tv.example.com/",
+      "description": "菠萝TV官网围绕电影、剧集、综艺、动漫与纪录片组织内容，提供清晰的分类、完整的元信息与克制的页面交互。",
+      "foundingDate": "2022",
+      "areaServed": "CN"
+    }
+  ]
+}
+</script>
+
+</body>
+  </html>

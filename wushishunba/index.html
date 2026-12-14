@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五十熟女_成熟女性生活方式_优雅穿搭与护肤指南</title>
+<meta name="description" content="聚焦五十熟女的生活方式平台，分享优雅穿搭、形象管理、护肤心得与长尾关键词挖掘思路，帮助成熟女性从容展现自信与魅力。">
+<meta name="keywords" content="五十熟女,成熟女性,优雅穿搭,护肤心得,长尾关键词挖掘">
+<meta name="author" content="五十熟女">
+<meta property="og:title" content="五十熟女_成熟女性生活方式_优雅穿搭与护肤指南">
+<meta property="og:description" content="聚焦五十熟女的生活方式平台，分享优雅穿搭、形象管理与护肤心得。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#7b3f5e;
+  --brand-2:#a8567c;
+  --brand-soft:#f4e6ec;
+  --accent:#c98b3f;
+  --ink:#2d2430;
+  --ink-2:#5a4c5e;
+  --line:#e3d6dc;
+  --bg:#fbf7f9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(123,63,94,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section-title{
+  font-size:clamp(1.5rem,1.6vw + 1rem,2.1rem);
+  color:var(--brand);
+  letter-spacing:.02em;
+  margin-bottom:.6rem;
+}
+.section-sub{color:var(--ink-2);max-width:640px;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:600;margin-bottom:.5rem;
+}
+.btn{
+  display:inline-block;padding:.72em 1.7em;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+  border:0;cursor:pointer;transition:.25s ease;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-2);transform:translateY(-2px);outline:none}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:1rem}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand);letter-spacing:.05em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.95rem;color:var(--ink-2);position:relative;padding:.3em 0;transition:color .2s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+  background:var(--brand-2);transition:width .25s;
+}
+.nav-links a:hover{color:var(--brand)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{font-size:.9rem;padding:.55em 1.2em}
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;
+  background:var(--brand-soft);border:0;cursor:pointer;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--brand);transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f7e9ef 0%,#fbf7f9 55%,#f3e7d8 100%);
+}
+.hero .container{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(48px,7vw,96px) 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,3vw + 1rem,3.2rem);
+  line-height:1.3;color:var(--brand);margin:.4rem 0 1rem;letter-spacing:.01em;
+}
+.hero p{color:var(--ink-2);max-width:34em;margin-bottom:1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.hero-img{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:4/5;
+}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.tag{
+  font-size:.82rem;padding:.3em .9em;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+}
+
+/* Stats */
+.stats{background:var(--brand);color:#fff}
+.stats .container{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;
+  padding:clamp(32px,4vw,52px) 0;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.5rem,2vw + 1rem,2.2rem);color:#ffe9f2}
+.stat span{font-size:.86rem;opacity:.85}
+
+/* Filters + cards */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.chip{
+  padding:.45em 1.15em;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);cursor:pointer;font-size:.88rem;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(123,63,94,.05);
+  transition:transform .3s ease,box-shadow .3s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card-img{aspect-ratio:16/10;overflow:hidden}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.card-body{padding:1.3rem 1.3rem 1.1rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.1rem;color:var(--ink);margin-bottom:.55rem;line-height:1.5}
+.card-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.82rem;color:var(--ink-2)}
+.like{
+  border:0;background:transparent;cursor:pointer;font-size:.85rem;
+  color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;
+  padding:.3em .6em;border-radius:999px;transition:.2s;
+}
+.like:hover{background:var(--brand-soft);color:var(--brand)}
+.like.liked{color:var(--brand);font-weight:700}
+
+/* Split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split .text h2{margin-bottom:1rem}
+.split .text p{color:var(--ink-2);margin-bottom:1rem}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;background:transparent;border:0;text-align:left;cursor:pointer;
+  padding:1.15rem .3rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--brand-2);font-size:1.2rem;transition:.3s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,opacity .3s;opacity:0}
+.faq-item.open .faq-a{max-height:400px;opacity:1}
+.faq-a p{padding:0 .3rem 1.2rem;color:var(--ink-2);font-size:.94rem}
+
+/* Comments */
+.comment-box{max-width:820px;margin:0 auto}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.4rem;margin-bottom:1rem;
+}
+.comment .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.6rem}
+.avatar{
+  width:38px;height:38px;border-radius:50%;background:var(--brand-soft);
+  display:grid;place-items:center;color:var(--brand);font-weight:700;font-size:.9rem;
+}
+.comment .who b{font-size:.95rem}
+.comment .who time{font-size:.78rem;color:var(--ink-2)}
+.comment p{font-size:.92rem;color:var(--ink-2)}
+.comment-actions{margin-top:.7rem;display:flex;gap:1rem;font-size:.8rem}
+.comment-actions button{
+  border:0;background:transparent;cursor:pointer;color:var(--ink-2);
+  font-size:.8rem;padding:.2em .4em;border-radius:6px;transition:.2s;
+}
+.comment-actions button:hover{color:var(--brand);background:var(--brand-soft)}
+
+/* Toolbar / toast */
+.toast{
+  position:fixed;left:50%;bottom:96px;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:var(--shadow);white-space:nowrap;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.fav{transition:.2s}
+.fav.on{color:var(--accent);font-weight:700}
+
+/* Footer */
+footer{background:#2d2430;color:#d8cdd4;padding:clamp(44px,6vw,72px) 0 28px;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(24px,4vw,48px)}
+footer h4{color:#fff;font-size:1rem;margin-bottom:1rem}
+footer a{color:#d8cdd4;transition:.2s}
+footer a:hover{color:#f1c6d9}
+footer li{margin-bottom:.55rem}
+.footer-bottom{
+  margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.82rem;
+}
+.footer-brand{color:#fff;font-size:1.2rem;font-weight:800;margin-bottom:.7rem}
+.footer-brand span{color:var(--accent)}
+
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;text-align:left}
+  .hero-img{aspect-ratio:16/10;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats .container{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:68px;left:0;right:0;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+    padding:0 6vw;
+  }
+  .nav-links.open{max-height:420px;padding:1rem 6vw 1.4rem}
+  .nav-links a{width:100%;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .nav-cta{display:none}
+  .burger{display:flex}
+  .grid-3{grid-template-columns:1fr}
+  .stats .container{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top">五十<span>熟女</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#style">优雅穿搭</a>
+      <a href="#care">护肤心得</a>
+      <a href="#insight">关键词洞察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comment">读者声音</a>
+    </nav>
+    <a class="btn nav-cta" href="#style">开始探索</a>
+    <button class="burger" id="burger" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div>
+        <span class="eyebrow">五十熟女 · 从容与自信</span>
+        <h1 id="hero-title">五十熟女：把岁月穿成优雅的日常</h1>
+        <p>五十熟女不是某个年龄的标签，而是一种生活方式的选择。这里记录成熟女性在穿搭、护肤、体态与心态上的真实经验，也分享关于成熟女性内容选题与关键词挖掘的观察，让每一次表达都更有力量。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#style">浏览穿搭灵感</a>
+          <a class="btn ghost" href="#insight">了解关键词洞察</a>
+        </div>
+        <div class="hero-tags">
+          <span class="tag">优雅穿搭</span>
+          <span class="tag">护肤心得</span>
+          <span class="tag">形象管理</span>
+          <span class="tag">长尾关键词</span>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80" alt="五十熟女在自然光下展现从容优雅的形象" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台数据">
+    <div class="container">
+      <div class="stat"><b>1,860+</b><span>累计分享选题</span></div>
+      <div class="stat"><b>320+</b><span>成熟女性故事</span></div>
+      <div class="stat"><b>96%</b><span>读者表示有共鸣</span></div>
+      <div class="stat"><b>12 年</b><span>形象管理观察</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="style" aria-labelledby="style-title">
+    <div class="container">
+      <span class="eyebrow">穿搭灵感</span>
+      <h2 class="section-title" id="style-title">五十熟女的优雅穿搭法则</h2>
+      <p class="section-sub">真正的优雅来自舒适与自信。围绕五十熟女常见的场景，从颜色、版型到配饰，整理出一套适合成熟女性的穿搭思路。</p>
+
+      <div class="filters" id="filters" role="group" aria-label="穿搭分类筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="日常">日常</button>
+        <button class="chip" data-cat="职场">职场</button>
+        <button class="chip" data-cat="聚会">聚会</button>
+        <button class="chip" data-cat="旅行">旅行</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="日常">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&q=80" alt="五十熟女日常穿着米色针织衫搭配长裤的简约造型" loading="lazy"></div>
+          <div class="card-body">
+            <h3>基础针织与阔腿裤的日常组合</h3>
+            <p>选择垂坠感好的针织上衣，搭配高腰阔腿裤，既修饰身形又保持自在。五十熟女在配色上可以尝试雾霾粉、燕麦白等柔和色调。</p>
+            <div class="card-meta">
+              <button class="like" data-likes="128">♡ <span>128</span></button>
+              <span>阅读 6 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=80" alt="五十熟女职场风格的大衣造型，展现干练气场" loading="lazy"></div>
+          <div class="card-body">
+            <h3>一件挺括大衣撑起职场气场</h3>
+            <p>适合五十熟女的职场穿搭不需要繁复。一件剪裁利落的纯色大衣，内搭同色系针织，再配一条丝巾，干练中带着温柔。</p>
+            <div class="card-meta">
+              <button class="like" data-likes="96">♡ <span>96</span></button>
+              <span>阅读 5 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="聚会">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="五十熟女参加聚会时的丝质长裙搭配" loading="lazy"></div>
+          <div class="card-body">
+            <h3>丝质长裙，聚会上的从容选择</h3>
+            <p>聚会场合不必追求夸张。一条有光泽感的丝质长裙，搭配低饱和度披肩，五十熟女的气质在灯光下自然流露。</p>
+            <div class="card-meta">
+              <button class="like" data-likes="73">♡ <span>73</span></button>
+              <span>阅读 4 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旅行">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80" alt="五十熟女旅行时的轻便外套与舒适鞋履" loading="lazy"></div>
+          <div class="card-body">
+            <h3>旅行穿搭：轻便与得体兼得</h3>
+            <p>五十熟女出行更看重舒适。选择轻盈的防风外套和缓震鞋，叠穿薄款内搭，温差变化时从容应对。</p>
+            <div class="card-meta">
+              <button class="like" data-likes="61">♡ <span>61</span></button>
+              <span>阅读 4 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="五十熟女选择的配饰细节，围巾与耳饰搭配" loading="lazy"></div>
+          <div class="card-body">
+            <h3>配饰细节决定整体质感</h3>
+            <p>一条丝巾、一对素雅耳饰，足以让五十熟女的日常造型更有层次。配饰宜精不宜多，与肤色、发色呼应更显协调。</p>
+            <div class="card-meta">
+              <button class="like" data-likes="45">♡ <span>45</span></button>
+              <span>阅读 3 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="职场">
+          <div class="card-img"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="五十熟女职场通勤的中性色套装搭配" loading="lazy"></div>
+          <div class="card-body">
+            <h3>中性色套装，成熟女性的稳妥答案</h3>
+            <p>灰紫、藏蓝、驼色这些中性色，对五十熟女非常友好。成套搭配省去选择成本，也更容易呈现统一的气场。</p>
+            <div class="card-meta">
+              <button class="like" data-likes="88">♡ <span>88</span></button>
+              <span>阅读 5 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="care" style="background:#fff" aria-labelledby="care-title">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=80" alt="五十熟女日常护肤步骤中的温和打底产品" loading="lazy">
+      <div class="text">
+        <span class="eyebrow">护肤心得</span>
+        <h2 class="section-title" id="care-title">成熟肌肤的温和焕活之道</h2>
+        <p>五十熟女的护肤重点，不是追求返老还童，而是让肌肤在稳定的状态下呈现健康光泽。清洁、保湿、防晒和作息，四件事做到位，效果往往比堆叠产品更明显。</p>
+        <p>成熟肌肤的油脂分泌减少，屏障更容易受损。选择温和氨基酸洁面、质地柔润的面霜，配合高效防晒，能帮助减少干燥与暗沉。每周一到两次的密集护理，也应以舒缓为主。</p>
+        <p>除了外护，内在状态同样重要。规律作息、适度运动、情绪稳定，都是五十熟女保持好气色的重要基础。护肤不必焦虑，找到适合自己的节奏，才是最可持续的方案。</p>
+        <a class="btn ghost" href="#insight">继续了解内容洞察</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insight" aria-labelledby="insight-title">
+    <div class="container">
+      <span class="eyebrow">内容洞察</span>
+      <h2 class="section-title" id="insight-title">关于五十熟女的长尾关键词挖掘思路</h2>
+      <p class="section-sub">做面向成熟女性的内容，关键词不能只停留在表面。围绕五十熟女的真实需求，从场景、痛点、搭配和心态出发，可以挖掘出更贴近读者的长尾关键词。</p>
+      <div class="split">
+        <div class="text">
+          <h3 style="color:var(--brand);margin-bottom:.8rem">从生活场景出发</h3>
+          <p>例如“五十熟女日常穿搭”“五十熟女春季外套推荐”“五十熟女适合的发型”都属于场景型长尾词。这类关键词真实反映读者在具体情境下的搜索意图，内容更容易被找到。</p>
+          <h3 style="color:var(--brand);margin:1.4rem 0 .8rem">从需求痛点出发</h3>
+          <p>“五十熟女皮肤干燥怎么办”“成熟女性如何选择香水”“五十岁女性显气质的配色”都是痛点型关键词。围绕问题给出具体可执行的方法，内容价值更高，也更利于读者停留。</p>
+          <h3 style="color:var(--brand);margin:1.4rem 0 .8rem">从心态与生活方式出发</h3>
+          <p>“五十熟女的生活态度”“成熟女性的自信从哪里来”“五十岁以后如何保持优雅”属于价值型关键词。这类内容与五十熟女的精神气质高度相关，能有效增强品牌与读者之间的连接。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=900&q=80" alt="五十熟女在书房整理内容选题与关键词笔记" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff" aria-labelledby="faq-title">
+    <div class="container">
+      <span class="eyebrow">常见问题</span>
+      <h2 class="section-title" id="faq-title">五十熟女常见疑问解答</h2>
+      <p class="section-sub">整理读者最常问到的几个问题，帮助五十熟女更从容地面对穿搭、护肤与内容创作。</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五十熟女适合什么颜色的衣服？</button>
+          <div class="faq-a"><p>低饱和度的雾霾粉、灰紫、燕麦白、藏蓝都适合五十熟女。关键是与肤色协调，避免大面积高饱和度撞色，整体会更显气质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成熟肌肤护肤最应该注意什么？</button>
+          <div class="faq-a"><p>五十熟女护肤应优先保证温和清洁、充分保湿和全年防晒。减少频繁更换产品，给肌肤稳定的适应期，比盲目叠加更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">长尾关键词挖掘对内容创作有什么帮助？</button>
+          <div class="faq-a"><p>围绕五十熟女的长尾关键词更贴近具体场景和真实需求，能帮助内容创作者找到更精准的选题方向，提升内容的可读性与触达效率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五十熟女如何保持优雅的体态？</button>
+          <div class="faq-a"><p>规律进行肩颈放松和核心训练，注意日常站姿与坐姿，避免长时间低头。体态的改善会直接提升整体气质，也是五十熟女优雅感的重要来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comment" aria-labelledby="comment-title">
+    <div class="container">
+      <span class="eyebrow">读者声音</span>
+      <h2 class="section-title" id="comment-title">五十熟女的真实分享</h2>
+      <p class="section-sub">来自读者的留言与反馈，每一条都值得被认真对待。</p>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="who">
+            <div class="avatar">林</div>
+            <div><b>林女士</b> <time datetime="2026-11-28">2026-11-28</time></div>
+          </div>
+          <p>看了五十熟女的穿搭建议，试着把衣柜里的颜色统一成低饱和度之后，整个人的状态都松弛了很多。原来优雅真的不需要用力。</p>
+          <div class="comment-actions">
+            <button class="like" data-likes="42">♡ <span>42</span></button>
+            <button class="fav">☆ 收藏</button>
+            <button class="share">分享</button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="who">
+            <div class="avatar">周</div>
+            <div><b>周女士</b> <time datetime="2026-11-30">2026-11-30</time></div>
+          </div>
+          <p>护肤部分讲得很实在，成熟肌肤确实更需要稳定。坚持温和保湿和防晒之后，皮肤状态比之前折腾各种产品时好多了。</p>
+          <div class="comment-actions">
+            <button class="like" data-likes="37">♡ <span>37</span></button>
+            <button class="fav">☆ 收藏</button>
+            <button class="share">分享</button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="who">
+            <div class="avatar">陈</div>
+            <div><b>陈女士</b> <time datetime="2026-12-02">2026-12-02</time></div>
+          </div>
+          <p>关于长尾关键词挖掘的思路很有启发。做内容不能只盯着大词，围绕五十熟女的真实生活去写，读者自然会留下来。</p>
+          <div class="comment-actions">
+            <button class="like" data-likes="29">♡ <span>29</span></button>
+            <button class="fav">☆ 收藏</button>
+            <button class="share">分享</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">五十<span>熟女</span></div>
+        <p>专注五十熟女的生活方式平台，分享优雅穿搭、护肤心得与内容洞察，让成熟女性在日常中自信表达。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#style">优雅穿搭</a></li>
+          <li><a href="#care">护肤心得</a></li>
+          <li><a href="#insight">关键词洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#style">五十熟女日常穿搭</a></li>
+          <li><a href="#care">成熟肌肤护理</a></li>
+          <li><a href="#insight">长尾关键词挖掘</a></li>
+          <li><a href="#comment">读者分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#faq">内容声明</a></li>
+          <li><a href="#comment">读者反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 五十熟女 · 保留所有权利</span>
+      <span>优雅不是年龄的结果，而是自我接纳的开始</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起菜单' : '打开菜单');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      cards.forEach(function(card){
+        var match = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = match ? '' : 'none';
+      });
+    });
+  });
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('链接已复制，去分享给朋友吧');
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(location.href).catch(function(){});
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "五十熟女",
+  "url": "https://example.com/",
+  "description": "聚焦五十熟女的生活方式平台，分享优雅穿搭、护肤心得与长尾关键词挖掘思路。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "五十熟女",
+    "slogan": "把岁月穿成优雅的日常"
+  }
+}
+</script>
+
+</body>
+</html>

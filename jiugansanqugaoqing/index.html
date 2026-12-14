@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久干三区_久干三区影视内容解析_三区高清观影指南</title>
+<meta name="description" content="久干三区聚焦高清影视内容解析，提供三区观影指南、片单推荐、幕后资讯与用户评测，内容每日更新，界面清爽、观影体验稳定流畅。">
+<meta name="keywords" content="久干三区,三区影视,免费观看,高清观影,影视解析">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7ea8;
+  --accent:#e08a3c;
+  --ink:#1b2430;
+  --ink-2:#4a5563;
+  --line:#dfe6ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2c8c6a;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);margin:0 0 .6rem}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:0 0 .5rem}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);margin:0 0 .4rem}
+p{margin:.5rem 0 1rem;color:var(--ink-2)}
+
+/* 顶部 */
+.topbar{background:var(--brand);color:#eaf3fa;font-size:.86rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{color:#cfe3f2}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+nav.links{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+nav.links a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;
+}
+nav.links a:hover,nav.links a:focus-visible{background:#eaf2f9;color:var(--brand);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:#eaf2f9;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#12385a 0%,#1f4e79 46%,#2e7ea8 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,60,.42),transparent 65%);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero h1{color:#fff}
+.hero p{color:#d7e7f3;font-size:1.02rem;max-width:38rem}
+.hero .tagline{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .85rem;border-radius:999px;font-size:.85rem;margin-bottom:.9rem;color:#eaf3fa;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#20140a;box-shadow:0 8px 20px rgba(224,138,60,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0a05a;transform:translateY(-2px);text-decoration:none;color:#20140a}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.42);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.3);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* 统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.8rem 1rem}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat small{color:#c9dff0;font-size:.8rem}
+
+/* 通用区块 */
+section.block{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.6rem}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:2px}
+.sec-head p{margin-top:.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+
+.pick{transition:transform .2s ease,box-shadow .2s ease}
+.pick:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(31,78,121,.16)}
+.pick .thumb{position:relative;overflow:hidden}
+.pick .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .45s ease}
+.pick:hover .thumb img{transform:scale(1.05)}
+.pick .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,56,90,.86);color:#fff;
+  font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.pick .body{padding:1rem 1.1rem 1.15rem}
+.pick .meta{font-size:.8rem;color:#7b8794;display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.55rem}
+.pick p{font-size:.92rem;margin:.4rem 0 0}
+
+/* 筛选 */
+.filterbar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchrow{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem}
+.searchrow input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.96rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.searchrow input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 4px rgba(46,126,168,.14)}
+.hint{font-size:.86rem;color:#7b8794;margin:0 0 1rem}
+
+/* 影评列表 */
+.review{display:grid;grid-template-columns:120px 1fr;gap:1rem;padding:1rem}
+.review img{border-radius:10px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.review h3{margin-bottom:.2rem;font-size:1.03rem}
+.review p{font-size:.9rem;margin:.2rem 0 .5rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .16s ease;
+  display:inline-flex;align-items:center;gap:.32rem;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini.liked{background:#fdeee0;border-color:var(--accent);color:#9a5410}
+.mini.saved{background:#e6f3ee;border-color:var(--ok);color:var(--ok)}
+
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem .2rem;
+  font-size:1.02rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"+";color:var(--brand-2);font-size:1.3rem;line-height:1;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 .2rem .9rem;margin:0;font-size:.94rem}
+
+/* 订阅/CTA */
+.cta{
+  background:linear-gradient(120deg,#1f4e79,#2e7ea8);color:#fff;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.3rem}
+.cta p{color:#d7e7f3;margin:0}
+#subForm{display:flex;gap:.6rem;flex-wrap:wrap}
+#subForm input{padding:.72rem 1.1rem;border-radius:999px;border:0;font-size:.95rem;min-width:220px;font-family:inherit}
+#subForm button{background:var(--accent);color:#20140a;border:0;border-radius:999px;padding:.72rem 1.4rem;font-weight:700;cursor:pointer;font-family:inherit}
+#subForm button:hover{background:#f0a05a}
+.msg{font-size:.86rem;margin-top:.5rem;color:#ffe3c7;min-height:1.2em}
+
+/* 作者弹窗 */
+dialog{
+  border:0;border-radius:16px;padding:0;max-width:min(520px,92vw);width:100%;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);color:var(--ink);
+}
+dialog::backdrop{background:rgba(12,30,48,.55)}
+.dlg-in{padding:1.6rem}
+.dlg-in h3{margin-top:0}
+.dlg-in .close{
+  float:right;background:#eef4f9;border:0;border-radius:50%;width:34px;height:34px;
+  cursor:pointer;color:var(--brand);font-size:1.1rem;line-height:1;
+}
+.dlg-in p{font-size:.94rem}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+footer.site{background:#12385a;color:#c9dff0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#bcd6e8;font-size:.9rem;display:block;padding:.16rem 0}
+footer.site a:hover{color:#fff}
+footer.site p{color:#a8c6dc;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93b6ce;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,78,121,.35);display:none;z-index:60;
+}
+#toTop.show{display:block}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 4vw 1rem;
+    box-shadow:0 14px 24px rgba(31,78,121,.12);
+  }
+  nav.links.open{display:flex}
+  nav.links a{padding:.7rem .4rem;border-radius:8px}
+  .burger{display:flex}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .review{grid-template-columns:88px 1fr}
+  .topbar .wrap{font-size:.78rem}
+  section.block{padding:2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>久干三区 · 高清影视内容解析与观影指南</span>
+    <span>更新时间：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot"></span>久干三区</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks"><span></span></button>
+    <nav class="links" id="navlinks" aria-label="主导航">
+      <a href="#intro">内容概览</a>
+      <a href="#picks">精选片单</a>
+      <a href="#reviews">用户评测</a>
+      <a href="#guide">观影指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#join">订阅动态</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="tagline">三区内容聚合 · 每日更新精选</span>
+        <h1>久干三区：高清影视内容解析与三区观影指南</h1>
+        <p>久干三区以稳定的播放体验与清晰的分类体系为核心，围绕三区影视内容提供片单推荐、幕后资讯、口碑汇总与观影路径说明。我们不做夸张承诺，只把每一部值得看的作品讲清楚：讲它的题材、它的看点、它适合什么时间观看，以及三区高清观影时该注意哪些细节。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,860+</b><small>累计收录片目</small></div>
+          <div class="stat"><b>96.4%</b><small>播放稳定度</small></div>
+          <div class="stat"><b>42 期</b><small>周度专题解析</small></div>
+          <div class="stat"><b>12 万</b><small>月度观影人次</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="久干三区影院放映厅场景，暖色灯光下的观影环境" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">CONTENT OVERVIEW</div>
+        <h2>关于久干三区的内容定位</h2>
+        <p>久干三区面向希望高效找到优质影视作品的中文用户。我们把内容拆成三条主线：题材与叙事分析、观影体验说明、以及长期可回看的片单沉淀。三区内容分类依据题材强度、节奏与适合场景划分，帮助你在有限的空闲时间里做出更合适的选择。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card pick">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="久干三区影视题材分类示意图，电影胶片与投影画面" loading="lazy" width="700" height="440"><span class="badge">题材解析</span></div>
+          <div class="body">
+            <h3>三区题材分类逻辑</h3>
+            <p>三区划分并不按热度排序，而是围绕叙事节奏与观看场景：一区偏强情节、二区重人物情绪、三区适合轻松顺手观看。久干三区在每个分类下补充时长、适宜时段与情绪基调说明。</p>
+            <div class="meta"><span>专题 14 期</span><span>阅读约 6 分钟</span></div>
+          </div>
+        </article>
+        <article class="card pick">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="久干三区高清播放画面示意，屏幕上呈现清晰的影视画面" loading="lazy" width="700" height="440"><span class="badge">体验说明</span></div>
+          <div class="body">
+            <h3>高清与流畅如何兼顾</h3>
+            <p>久干三区建议根据网络带宽选择清晰度，优先保证连续观看。我们整理了三区免费观看场景下的加载顺序、缓冲策略与设备适配建议，减少中途等待。</p>
+            <div class="meta"><span>实测 8 款设备</span><span>更新于 12 月</span></div>
+          </div>
+        </article>
+        <article class="card pick">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="久干三区片单收藏与回看列表界面示意" loading="lazy" width="700" height="440"><span class="badge">片单沉淀</span></div>
+          <div class="body">
+            <h3>可回看的长期片单</h3>
+            <p>每周整理三区影视片单，标注首看推荐与二刷价值。久干三区不追一时热度，而是把真正适合重复观看的作品留在列表里，方便随时调取。</p>
+            <div class="meta"><span>42 期周报</span><span>持续更新</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="picks" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">SELECTED LIST</div>
+        <h2>三区精选片单与标签筛选</h2>
+        <p>下方片单按三区标签归类，点击标签即可筛选。每部作品都附有一句核心看点与适合的观看时段，帮助你快速取舍。久干三区的片单更新以内容质量为先，不做数量堆叠。</p>
+      </div>
+
+      <div class="searchrow">
+        <input id="searchInput" type="search" placeholder="搜索片名或关键词，例如：悬疑、纪录、家庭" aria-label="搜索片单">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="hint" id="searchHint">当前显示全部片目，共 9 部。</p>
+
+      <div class="filterbar" role="group" aria-label="片单标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="一区">一区 · 强情节</button>
+        <button class="chip" data-tag="二区">二区 · 人物向</button>
+        <button class="chip" data-tag="三区">三区 · 轻松看</button>
+        <button class="chip" data-tag="纪录片">纪录片</button>
+      </div>
+
+      <div class="grid-3" id="pickGrid">
+        <article class="card pick" data-tag="一区 悬疑" data-name="暗涌来电">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="一区悬疑片《暗涌来电》剧照氛围，夜间街灯与人物剪影" loading="lazy" width="700" height="440"><span class="badge">一区</span></div>
+          <div class="body">
+            <h3>暗涌来电</h3>
+            <p>一通错拨电话牵出三段旧事，节奏紧凑，适合晚间连续观看，三区片单中情节推进最直接的一部。</p>
+            <div class="meta"><span>悬疑</span><span>112 分钟</span><span>适宜 21:00 后</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="二区 家庭" data-name="长桌边的冬天">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="二区家庭题材《长桌边的冬天》画面，窗边餐桌与冬日光线" loading="lazy" width="700" height="440"><span class="badge">二区</span></div>
+          <div class="body">
+            <h3>长桌边的冬天</h3>
+            <p>以一顿家常饭展开三代人的沉默与和解，人物情绪细腻，适合周末白天安静观看。</p>
+            <div class="meta"><span>家庭</span><span>98 分钟</span><span>适宜午后</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="三区 喜剧" data-name="下班以后别说话">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=70" alt="三区轻喜剧《下班以后别说话》场景，城市夜景与咖啡杯" loading="lazy" width="700" height="440"><span class="badge">三区</span></div>
+          <div class="body">
+            <h3>下班以后别说话</h3>
+            <p>轻喜剧节奏，碎片时间也能顺畅跟进，是三区免费观看场景里回看率较高的一部。</p>
+            <div class="meta"><span>喜剧</span><span>86 分钟</span><span>适宜通勤</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="纪录片 一区" data-name="河岸的第三种时间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=70" alt="纪录片《河岸的第三种时间》画面，清晨河岸与慢行的人" loading="lazy" width="700" height="440"><span class="badge">纪录片</span></div>
+          <div class="body">
+            <h3>河岸的第三种时间</h3>
+            <p>纪录长片，镜头克制，讲一条河流与沿岸居民的日常。久干三区把它归入适合慢看的一类。</p>
+            <div class="meta"><span>纪录</span><span>134 分钟</span><span>适宜清晨</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="一区 动作" data-name="窄巷追击">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="一区动作片《窄巷追击》画面，夜间窄巷与快速移动身影" loading="lazy" width="700" height="440"><span class="badge">一区</span></div>
+          <div class="body">
+            <h3>窄巷追击</h3>
+            <p>动作设计干净，情节推进密集。三区片单中适合一口气看完的强情绪作品。</p>
+            <div class="meta"><span>动作</span><span>105 分钟</span><span>适宜晚间</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="二区 剧情" data-name="旧琴房">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=700&q=70" alt="二区剧情片《旧琴房》画面，琴键与窗边光线" loading="lazy" width="700" height="440"><span class="badge">二区</span></div>
+          <div class="body">
+            <h3>旧琴房</h3>
+            <p>以音乐串联两代人的选择，情绪起伏不大但余味足，适合安静时段观看。</p>
+            <div class="meta"><span>剧情</span><span>121 分钟</span><span>适宜夜间</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="三区 生活" data-name="周末市场">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=70" alt="三区生活片《周末市场》画面，清晨集市与摊位人群" loading="lazy" width="700" height="440"><span class="badge">三区</span></div>
+          <div class="body">
+            <h3>周末市场</h3>
+            <p>生活流叙事，画面明亮。久干三区推荐给想轻松看完一部的观众，不需要记住复杂线索。</p>
+            <div class="meta"><span>生活</span><span>92 分钟</span><span>适宜白天</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="纪录片 三区" data-name="城边种树的人">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="纪录片《城边种树的人》画面，城市边缘树林与晨光" loading="lazy" width="700" height="440"><span class="badge">纪录片</span></div>
+          <div class="body">
+            <h3>城边种树的人</h3>
+            <p>短篇纪录合集，每集十几分钟，适合分段观看。三区高清观影时可随时暂停不丢线索。</p>
+            <div class="meta"><span>纪录</span><span>6 集 × 16 分</span><span>适宜任意时段</span></div>
+          </div>
+        </article>
+
+        <article class="card pick" data-tag="一区 科幻" data-name="轨道之外">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=700&q=70" alt="一区科幻片《轨道之外》画面，星空与轨道空间构图" loading="lazy" width="700" height="440"><span class="badge">一区</span></div>
+          <div class="body">
+            <h3>轨道之外</h3>
+            <p>设定清晰、解释克制，适合喜欢思辨的观众。久干三区建议搭配大屏观看以保留画面细节。</p>
+            <div class="meta"><span>科幻</span><span>128 分钟</span><span>适宜大屏</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="hint" id="emptyHint" style="display:none">没有匹配的片目，试试“悬疑”“纪录”“三区”等关键词。</p>
+    </div>
+  </section>
+
+  <section class="block" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">USER REVIEWS</div>
+        <h2>三区影视用户评测与点赞收藏</h2>
+        <p>以下评测来自久干三区长期观众，内容围绕观看体验、节奏感受与画面呈现，不涉及剧透式描述。你可以为认同的评测点赞或收藏，状态会在本次浏览中保留。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="review">
+            <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=70" alt="久干三区用户评测作者头像，青年观众" loading="lazy" width="300" height="400">
+            <div>
+              <h3>“三区片单帮我省下挑片时间”</h3>
+              <p>以前打开列表要翻很久，现在直接按标签看。久干三区把时长和适宜时段写清楚，这点很实用，晚上只剩一小时也不会踩到两小时长片。</p>
+              <div class="actions">
+                <button class="mini like" data-count="38" aria-pressed="false">👍 有用 <span>38</span></button>
+                <button class="mini save" aria-pressed="false">☆ 收藏</button>
+                <button class="mini author" data-name="陈屿" data-role="久干三区长期观众，注册 3 年" data-note="偏爱纪录片与生活流叙事，年均观影 120 部。">作者信息</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="review">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="久干三区用户评测作者头像，中年男性观众" loading="lazy" width="300" height="400">
+            <div>
+              <h3>“画质说明写得实在”</h3>
+              <p>三区高清观影最怕反复缓冲。按指南里的顺序先稳后清，连续看完一部没什么中断，家里老设备也扛得住。</p>
+              <div class="actions">
+                <button class="mini like" data-count="26" aria-pressed="false">👍 有用 <span>26</span></button>
+                <button class="mini save" aria-pressed="false">☆ 收藏</button>
+                <button class="mini author" data-name="周延" data-role="家庭用户，关注设备适配" data-note="常用电视与平板观看，重视连续播放体验与字幕可读性。">作者信息</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="review">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=70" alt="久干三区用户评测作者头像，女性观众侧脸" loading="lazy" width="300" height="400">
+            <div>
+              <h3>“二区的人物片值得慢慢看”</h3>
+              <p>久干三区把二区定位成人物向很准确。情绪不吵，适合周末下午。收藏了几部准备二刷，标注二刷价值这点很贴心。</p>
+              <div class="actions">
+                <button class="mini like" data-count="45" aria-pressed="false">👍 有用 <span>45</span></button>
+                <button class="mini save" aria-pressed="false">☆ 收藏</button>
+                <button class="mini author" data-name="林茉" data-role="影评投稿者，专注人物叙事" data-note="写过多篇三区人物题材解析，喜欢留白多的作品。">作者信息</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="review">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=70" alt="久干三区用户评测作者头像，戴眼镜的男性观众" loading="lazy" width="300" height="400">
+            <div>
+              <h3>“专题解析不堆术语”</h3>
+              <p>题材解析写得直白，能看出是认真看完再写的。三区免费观看的说明也不绕弯，第一次来的人照着做就能上手。</p>
+              <div class="actions">
+                <button class="mini like" data-count="19" aria-pressed="false">👍 有用 <span>19</span></button>
+                <button class="mini save" aria-pressed="false">☆ 收藏</button>
+                <button class="mini author" data-name="许知远" data-role="内容观察者，关注影视分类" data-note="长期记录影视分类体系与标签设计，供新用户参考。">作者信息</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">VIEWING GUIDE</div>
+        <h2>久干三区观影指南：从选片到看完</h2>
+        <p>一份可执行的流程说明，覆盖选片、设备准备、清晰度选择与观看节奏。久干三区建议先明确可用时间，再按标签筛选，最后依据网络情况调整清晰度，整个过程一般不超过五分钟。</p>
+      </div>
+      <div class="grid-4">
+        <div class="card" style="padding:1.1rem">
+          <h3>第一步 · 定时间</h3>
+          <p>先看可支配时长：少于 40 分钟选短篇或纪录合集，一小时左右选三区轻松片，两小时以上再进一区强情节。</p>
+        </div>
+        <div class="card" style="padding:1.1rem">
+          <h3>第二步 · 挑标签</h3>
+          <p>用一区、二区、三区标签缩小范围，再叠加题材关键词。久干三区片单中每部都标注了适宜时段，减少中途放弃。</p>
+        </div>
+        <div class="card" style="padding:1.1rem">
+          <h3>第三步 · 稳画质</h3>
+          <p>网络一般时先用标准清晰度起播，稳定后手动升一档。三区高清观影的关键是连续，而不是一开始就顶到最高。</p>
+        </div>
+        <div class="card" style="padding:1.1rem">
+          <h3>第四步 · 留记录</h3>
+          <p>看完顺手收藏或记一句感受，久干三区的回看列表会更好用。二刷时优先挑标注过二刷价值的作品。</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:1.6rem">
+        <div class="card" style="padding:1.3rem">
+          <h3>三区免费观看场景的设备建议</h3>
+          <p>手机端优先竖屏浏览片单、横屏观看正片，触控区域更顺手；平板适合放在支架上连续观看；电视端建议提前确认字幕大小设置。久干三区整理的经验是：先固定一种设备习惯，再谈清晰度，体验会更稳定。</p>
+          <p>如果同一网络下多设备同时使用，建议错开高峰，或者为观看设备单独预留带宽。三区片单中的短篇内容对此更友好，中途缓冲影响也小。</p>
+        </div>
+        <div class="card" style="padding:1.3rem">
+          <h3>如何判断一部片是否适合自己</h3>
+          <p>看三处信息：题材标签、时长、情绪基调。久干三区在片单里把这三项放在一起呈现，就是为了让你在十秒内做出判断。若你今晚只想放空，选三区；若想跟着情节走，选一区；若想留点余味，选二区。</p>
+          <p>另外别忽略“适宜时段”。同一部作品，深夜和午后看是两种体验。片单标注不是限制，只是给一个参考起点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>久干三区常见问答</h2>
+        <p>以下是观众最常问的几个问题，点击标题即可展开查看。若还有疑问，可通过页面底部订阅入口留下你的关注点。</p>
+      </div>
+      <div class="card" style="padding:0 1.2rem">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三区是怎么划分的？</button>
+          <div class="faq-a"><p>三区不是等级区分，而是观看场景区分：一区偏强情节与密集推进，二区偏人物情绪与叙事留白，三区偏轻松顺手、可分段观看。久干三区在每部作品旁标注归属，方便按当下状态选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久干三区的片单多久更新一次？</button>
+          <div class="faq-a"><p>周度更新为主，遇到集中上新的时段会加更专题解析。片单只增不减的条目会定期整理，把更适合回看的作品保留在长期列表里。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放卡顿时应该怎么处理？</button>
+          <div class="faq-a"><p>先降一档清晰度并等待缓冲稳定，再确认同一网络下是否有其他大流量设备。三区免费观看场景中，稳定优先通常比追求最高画质更省时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以投稿自己的评测吗？</button>
+          <div class="faq-a"><p>可以。久干三区接受围绕观看体验、节奏感受与画面呈现的评测，建议附上片名与所属标签。稿件会先做基础校对，再安排展示位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保存吗？</button>
+          <div class="faq-a"><p>在本次浏览过程中，点赞数与收藏状态会即时变化并保留在当前页面。刷新后回到初始状态，这是前端演示行为，便于你反复体验筛选与收藏流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅久干三区周度片单</h2>
+          <p>每周一封，包含三区精选片单、专题解析与观影提示。不频繁推送，随时可退订。</p>
+          <div class="msg" id="subMsg" role="status" aria-live="polite"></div>
+        </div>
+        <form id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入常用邮箱" aria-label="订阅邮箱" required>
+          <button type="submit">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>久干三区</h3>
+        <p>聚焦三区影视内容解析与高清观影指南，提供片单推荐、专题解读与用户评测，内容按周度节奏更新。</p>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <a href="#intro">内容概览</a>
+        <a href="#picks">精选片单</a>
+        <a href="#reviews">用户评测</a>
+        <a href="#guide">观影指南</a>
+      </div>
+      <div>
+        <h3>常用标签</h3>
+        <a href="#picks">一区 · 强情节</a>
+        <a href="#picks">二区 · 人物向</a>
+        <a href="#picks">三区 · 轻松看</a>
+        <a href="#picks">纪录片合集</a>
+      </div>
+      <div>
+        <h3>帮助</h3>
+        <a href="#faq">常见问答</a>
+        <a href="#join">订阅动态</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 久干三区 · 影视内容解析与观影指南</span>
+      <span>页面内容为信息整理与体验说明</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="authorDlg" aria-labelledby="dlgTitle">
+  <div class="dlg-in">
+    <button class="close" id="dlgClose" aria-label="关闭">×</button>
+    <h3 id="dlgTitle">作者信息</h3>
+    <p id="dlgRole"></p>
+    <p id="dlgNote"></p>
+  </div>
+</dialog>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久干三区",
+  "url":"https://example.com/",
+  "description":"久干三区聚焦高清影视内容解析与三区观影指南，提供片单推荐、专题解读与用户评测。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"久干三区",
+    "description":"影视内容解析与观影指南品牌"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navlinks=document.getElementById('navlinks');
+  burger.addEventListener('click',function(){
+    var open=navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navlinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#pickGrid .pick'));
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var searchHint=document.getElementById('searchHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeTag='all';
+
+  function apply(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var text=(card.getAttribute('data-name')+' '+tag+' '+card.textContent).toLowerCase();
+      var tagOk=(activeTag==='all')||tag.indexOf(activeTag)>-1;
+      var qOk=!q||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    searchHint.textContent='当前显示 '+visible+' 部片目，共 9 部。';
+    emptyHint.style.display=visible?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-tag');
+      apply();
+    });
+  });
+  searchBtn.addEventListener('click',apply);
+  searchInput.addEventListener('input',apply);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();apply();}
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      if(pressed){
+        n=Math.max(0,n-1);
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+        toast('已取消点赞');
+      }else{
+        n=n+1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+        toast('感谢你的点赞');
+      }
+      btn.setAttribute('data-count',n);
+      span.textContent=n;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* 作者弹窗 */
+  var dlg=document.getElementById('authorDlg');
+  var dlgRole=document.getElementById('dlgRole');
+  var dlgNote=document.getElementById('dlgNote');
+  document.querySelectorAll('.mini.author').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.getElementById('dlgTitle').textContent=btn.getAttribute('data-name')+' · 作者信息';
+      dlgRole.textContent=btn.getAttribute('data-role');
+      dlgNote.textContent=btn.getAttribute('data-note');
+      if(typeof dlg.showModal==='function'){dlg.showModal();}else{dlg.setAttribute('open','');}
+    });
+  });
+  document.getElementById('dlgClose').addEventListener('click',function(){
+    if(typeof dlg.close==='function'){dlg.close();}else{dlg.removeAttribute('open');}
+  });
+  dlg.addEventListener('click',function(e){
+    if(e.target===dlg){
+      if(typeof dlg.close==='function'){dlg.close();}else{dlg.removeAttribute('open');}
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* 订阅 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    if(!v||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent='请输入有效的邮箱地址，我们会发送周度片单。';
+      return;
+    }
+    subMsg.textContent='订阅成功，下一期三区片单将发送至 '+v+'。';
+    subEmail.value='';
+    toast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
